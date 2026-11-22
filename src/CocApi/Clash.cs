@@ -8,12 +8,12 @@ namespace CocApi;
 
 public static class Clash
 {
-    public static Unit BarbarianKing { get; } = new(Village.Home, Resource.DarkElixir, 1, 105, "Barbarian King");
-    public static Unit ArcherQueen { get; } = new(Village.Home, Resource.DarkElixir, 2, 105, "Archer Queen");
-    public static Unit MinionPrince { get; } = new(Village.Home, Resource.DarkElixir, 3, 95, "Minion Prince");
-    public static Unit GrandWarden { get; } = new(Village.Home, Resource.Elixir, 4, 80, "Grand Warden");
-    public static Unit RoyalChampion { get; } = new(Village.Home, Resource.DarkElixir, 5, 55, "Royal Champion");
-    public static Unit DragonDuke { get; } = new(Village.Home, Resource.DarkElixir, 6, 25, "Dragon Duke");
+    public static Unit BarbarianKing { get; } = new(Village.Home, Resource.DarkElixir, 1, 115, "Barbarian King");
+    public static Unit ArcherQueen { get; } = new(Village.Home, Resource.DarkElixir, 2, 115, "Archer Queen");
+    public static Unit MinionPrince { get; } = new(Village.Home, Resource.DarkElixir, 3, 100, "Minion Prince");
+    public static Unit GrandWarden { get; } = new(Village.Home, Resource.Elixir, 4, 90, "Grand Warden");
+    public static Unit RoyalChampion { get; } = new(Village.Home, Resource.DarkElixir, 5, 60, "Royal Champion");
+    public static Unit DragonDuke { get; } = new(Village.Home, Resource.DarkElixir, 6, 30, "Dragon Duke");
     public static Unit BattleMachine { get; } = new(Village.BuilderBase, Resource.Elixir, 7, 35, "Battle Machine");
     public static Unit BattleCopter { get; } = new(Village.BuilderBase, Resource.Elixir, 8, 35, "Battle Copter");
 
@@ -202,7 +202,7 @@ public static class Clash
         new Unit(Village.Home, Resource.Elixir, 9, 4, "Sky Wagon", 96)
     ];
 
-    public const int MAX_TOWN_HALL_LEVEL = 18;
+    public const int MAX_TOWN_HALL_LEVEL = 19;
 
     public const int MAX_BUILD_BASE_LEVEL = 10;
 
