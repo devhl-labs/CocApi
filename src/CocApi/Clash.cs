@@ -164,7 +164,22 @@ public static class Clash
         new Unit(Village.BuilderBase, Resource.Elixir, 412, 20, "Electrofire Wizard")
     ];
 
-    public static Unit[] Troops { get; } = ElixerTroops.Union(DarkElixerTroops).Union(SuperTroops).Union(BuilderBaseTroops).ToArray();
+    public static Unit[] Squads { get; } = [
+        new Unit(Village.Home, Resource.Elixir, 501, 3, "Barch Squad"),
+        new Unit(Village.Home, Resource.Elixir, 502, 3, "Giant Wizard Squad"),
+        new Unit(Village.Home, Resource.Elixir, 503, 3, "Wall Breaker Squad"),
+        new Unit(Village.Home, Resource.DarkElixir, 504, 3, "Minion Squad"),
+        new Unit(Village.Home, Resource.Elixir, 505, 3, "Balloon Squad"),
+        new Unit(Village.Home, Resource.DarkElixir, 506, 3, "Golem Witch Squad"),
+        new Unit(Village.Home, Resource.DarkElixir, 507, 3, "Hog Rider Squad"),
+        new Unit(Village.Home, Resource.Elixir, 508, 3, "Miner Squad"),
+        new Unit(Village.Home, Resource.Elixir, 509, 3, "Healer Squad"),
+        new Unit(Village.Home, Resource.Elixir, 510, 3, "P.E.K.K.A Titan Squad"),
+        new Unit(Village.Home, Resource.Elixir, 511, 3, "Dragon Squad"),
+        new Unit(Village.Home, Resource.Elixir, 512, 3, "Baby Dragon Squad")
+    ];
+
+    public static Unit[] Troops { get; } = ElixerTroops.Union(DarkElixerTroops).Union(SuperTroops).Union(BuilderBaseTroops).Union(Squads).ToArray();
 
     public static Unit[] Spells { get; } =
     [
