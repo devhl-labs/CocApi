@@ -58,25 +58,25 @@ public static class Clash
         new Unit(Village.Home, Resource.DarkElixir, 12, 10, "Greedy Raven")
     ];
 
-    private static readonly Unit _barbarian    = new(Village.Home, Resource.Elixir, 101, 13, "Barbarian", 0);
-    private static readonly Unit _archer       = new(Village.Home, Resource.Elixir, 102, 14, "Archer", 1);
-    private static readonly Unit _giant        = new(Village.Home, Resource.Elixir, 103, 14, "Giant", 3);
-    private static readonly Unit _goblin       = new(Village.Home, Resource.Elixir, 104, 10, "Goblin", 2);
-    private static readonly Unit _wallBreaker  = new(Village.Home, Resource.Elixir, 105, 14, "Wall Breaker", 4);
-    private static readonly Unit _balloon      = new(Village.Home, Resource.Elixir, 106, 13, "Balloon", 5);
-    private static readonly Unit _wizard       = new(Village.Home, Resource.Elixir, 107, 14, "Wizard", 6);
+    private static readonly Unit _barbarian    = new(Village.Home, Resource.Elixir, 101, 14, "Barbarian", 0);
+    private static readonly Unit _archer       = new(Village.Home, Resource.Elixir, 102, 15, "Archer", 1);
+    private static readonly Unit _giant        = new(Village.Home, Resource.Elixir, 103, 15, "Giant", 3);
+    private static readonly Unit _goblin       = new(Village.Home, Resource.Elixir, 104, 11, "Goblin", 2);
+    private static readonly Unit _wallBreaker  = new(Village.Home, Resource.Elixir, 105, 15, "Wall Breaker", 4);
+    private static readonly Unit _balloon      = new(Village.Home, Resource.Elixir, 106, 14, "Balloon", 5);
+    private static readonly Unit _wizard       = new(Village.Home, Resource.Elixir, 107, 15, "Wizard", 6);
     private static readonly Unit _dragon       = new(Village.Home, Resource.Elixir, 109, 13, "Dragon", 8);
     private static readonly Unit _babyDragon   = new(Village.Home, Resource.Elixir, 111, 12, "Baby Dragon", 23);
     private static readonly Unit _miner        = new(Village.Home, Resource.Elixir, 112, 12, "Miner", 24);
     private static readonly Unit _yeti         = new(Village.Home, Resource.Elixir, 114, 8, "Yeti", 53);
     private static readonly Unit _electroTitan = new(Village.Home, Resource.Elixir, 116, 5, "Electro Titan", 95);
 
-    private static readonly Unit _minion      = new(Village.Home, Resource.DarkElixir, 201, 14, "Minion", 10);
-    private static readonly Unit _hogRider    = new(Village.Home, Resource.DarkElixir, 202, 15, "Hog Rider", 11);
-    private static readonly Unit _valkyrie    = new(Village.Home, Resource.DarkElixir, 203, 12, "Valkyrie", 12);
-    private static readonly Unit _witch       = new(Village.Home, Resource.DarkElixir, 205, 8, "Witch", 14);
-    private static readonly Unit _lavaHound   = new(Village.Home, Resource.DarkElixir, 206, 8, "Lava Hound", 17);
-    private static readonly Unit _bowler      = new(Village.Home, Resource.DarkElixir, 207, 8, "Bowler", 22);
+    private static readonly Unit _minion      = new(Village.Home, Resource.DarkElixir, 201, 15, "Minion", 10);
+    private static readonly Unit _hogRider    = new(Village.Home, Resource.DarkElixir, 202, 16, "Hog Rider", 11);
+    private static readonly Unit _valkyrie    = new(Village.Home, Resource.DarkElixir, 203, 13, "Valkyrie", 12);
+    private static readonly Unit _witch       = new(Village.Home, Resource.DarkElixir, 205, 9, "Witch", 14);
+    private static readonly Unit _lavaHound   = new(Village.Home, Resource.DarkElixir, 206, 9, "Lava Hound", 17);
+    private static readonly Unit _bowler      = new(Village.Home, Resource.DarkElixir, 207, 11, "Bowler", 22);
 
     public static Unit[] ElixerTroops { get; } = [
         _barbarian,
@@ -87,20 +87,20 @@ public static class Clash
         _balloon,
 
         _wizard,
-        new Unit(Village.Home, Resource.Elixir, 108, 11, "Healer", 7),
+        new Unit(Village.Home, Resource.Elixir, 108, 12, "Healer", 7),
         _dragon,
-        new Unit(Village.Home, Resource.Elixir, 110, 13, "P.E.K.K.A", 9),
+        new Unit(Village.Home, Resource.Elixir, 110, 14, "P.E.K.K.A", 9),
         _babyDragon,
         _miner,
 
-        new Unit(Village.Home, Resource.Elixir, 113, 9, "Electro Dragon", 59),
+        new Unit(Village.Home, Resource.Elixir, 113, 10, "Electro Dragon", 59),
         _yeti,
-        new Unit(Village.Home, Resource.Elixir, 115, 6, "Dragon Rider", 65),
+        new Unit(Village.Home, Resource.Elixir, 115, 7, "Dragon Rider", 65),
         _electroTitan,
-        new Unit(Village.Home, Resource.Elixir, 117, 4, "Root Rider", 110),
-        new Unit(Village.Home, Resource.Elixir, 118, 4, "Thrower", 132),
+        new Unit(Village.Home, Resource.Elixir, 117, 5, "Root Rider", 110),
+        new Unit(Village.Home, Resource.Elixir, 118, 5, "Thrower", 132),
 
-        new Unit(Village.Home, Resource.Elixir, 119, 3, "Meteor Golem", 177),
+        new Unit(Village.Home, Resource.Elixir, 119, 4, "Meteor Golem", 177),
 
         // seasonal
         new Unit(Village.Home, Resource.Elixir, 180, _wizard.MaxLevel, "Ice Wizard", 30, true),
@@ -117,7 +117,7 @@ public static class Clash
         _minion,
         _hogRider,
         _valkyrie,
-        new Unit(Village.Home, Resource.DarkElixir, 204, 15, "Golem", 13),
+        new Unit(Village.Home, Resource.DarkElixir, 204, 16, "Golem", 13),
         _witch,
         _lavaHound,
         _bowler,
@@ -126,6 +126,7 @@ public static class Clash
         new Unit(Village.Home, Resource.DarkElixir, 210, 4, "Apprentice Warden", 97),
         new Unit(Village.Home, Resource.DarkElixir, 211, 6, "Druid", 123),
         new Unit(Village.Home, Resource.DarkElixir, 212, 4, "Furnace", 150),
+        new Unit(Village.Home, Resource.DarkElixir, 216, 5, "Ruin Witch", 155),
     ];
 
     public static Unit[] SuperTroops { get; } = [
@@ -139,7 +140,7 @@ public static class Clash
         new Unit(Village.Home, Resource.DarkElixir, 308, _dragon, "Super Dragon", 81),
         new Unit(Village.Home, Resource.Elixir, 309, _babyDragon, "Inferno Dragon", 63),
         new Unit(Village.Home, Resource.DarkElixir, 315, _miner, "Super Miner", 56),
-        new Unit(Village.Home, Resource.DarkElixir, 315, _yeti, "Super Yeti", 999999),
+        new Unit(Village.Home, Resource.DarkElixir, 317, _yeti, "Super Yeti", 999999),
         new Unit(Village.Home, Resource.DarkElixir, 310, _minion, "Super Minion", 84),
         new Unit(Village.Home, Resource.DarkElixir, 316, _hogRider, "Super Hog Rider", 98),
         new Unit(Village.Home, Resource.DarkElixir, 311, _valkyrie, "Super Valkyrie", 64),
@@ -163,12 +164,27 @@ public static class Clash
         new Unit(Village.BuilderBase, Resource.Elixir, 412, 20, "Electrofire Wizard")
     ];
 
-    public static Unit[] Troops { get; } = ElixerTroops.Union(DarkElixerTroops).Union(SuperTroops).Union(BuilderBaseTroops).ToArray();
+    public static Unit[] Squads { get; } = [
+        new Unit(Village.Home, Resource.Elixir, 501, 3, "Barch Squad"),
+        new Unit(Village.Home, Resource.Elixir, 502, 3, "Giant Wizard Squad"),
+        new Unit(Village.Home, Resource.Elixir, 503, 3, "Wall Breaker Squad"),
+        new Unit(Village.Home, Resource.DarkElixir, 504, 3, "Minion Squad"),
+        new Unit(Village.Home, Resource.Elixir, 505, 3, "Balloon Squad"),
+        new Unit(Village.Home, Resource.DarkElixir, 506, 3, "Golem Witch Squad"),
+        new Unit(Village.Home, Resource.DarkElixir, 507, 3, "Hog Rider Squad"),
+        new Unit(Village.Home, Resource.Elixir, 508, 3, "Miner Squad"),
+        new Unit(Village.Home, Resource.Elixir, 509, 3, "Healer Squad"),
+        new Unit(Village.Home, Resource.Elixir, 510, 3, "P.E.K.K.A Titan Squad"),
+        new Unit(Village.Home, Resource.Elixir, 511, 3, "Dragon Squad"),
+        new Unit(Village.Home, Resource.Elixir, 512, 3, "Baby Dragon Squad")
+    ];
+
+    public static Unit[] Troops { get; } = ElixerTroops.Union(DarkElixerTroops).Union(SuperTroops).Union(BuilderBaseTroops).Union(Squads).ToArray();
 
     public static Unit[] Spells { get; } =
     [
-        new Unit(Village.Home, Resource.Elixir, 101, 11, "Lightning Spell", 0),
-        new Unit(Village.Home, Resource.Elixir, 102, 10, "Healing Spell", 1),
+        new Unit(Village.Home, Resource.Elixir, 101, 14, "Lightning Spell", 0),
+        new Unit(Village.Home, Resource.Elixir, 102, 13, "Healing Spell", 1),
         new Unit(Village.Home, Resource.Elixir, 103, 7, "Rage Spell", 2),
         new Unit(Village.Home, Resource.Elixir, 104, 5, "Jump Spell", 3),
         new Unit(Village.Home, Resource.Elixir, 105, 8, "Freeze Spell", 5),
@@ -178,12 +194,13 @@ public static class Clash
         new Unit(Village.Home, Resource.Elixir, 109, 1, "Birthday Boom", 22, true),
         new Unit(Village.Home, Resource.Elixir, 110, 7, "Recall Spell", 53),
         new Unit(Village.Home, Resource.Elixir, 111, 5, "Revive Spell", 98),
+        new Unit(Village.Home, Resource.Elixir, 217, 4, "Heroic Spell", 160),
 
-        new Unit(Village.Home, Resource.DarkElixir, 201, 10, "Poison Spell", 9),
+        new Unit(Village.Home, Resource.DarkElixir, 201, 13, "Poison Spell", 9),
         new Unit(Village.Home, Resource.DarkElixir, 202, 8, "Earthquake Spell", 10),
-        new Unit(Village.Home, Resource.DarkElixir, 203, 5, "Haste Spell", 11),
+        new Unit(Village.Home, Resource.DarkElixir, 203, 8, "Haste Spell", 11),
         new Unit(Village.Home, Resource.DarkElixir, 204, 8, "Skeleton Spell", 17),
-        new Unit(Village.Home, Resource.DarkElixir, 205, 6, "Bat Spell", 28),
+        new Unit(Village.Home, Resource.DarkElixir, 205, 9, "Bat Spell", 28),
         new Unit(Village.Home, Resource.DarkElixir, 213, 5, "Overgrowth Spell", 70),
         new Unit(Village.Home, Resource.DarkElixir, 214, 6, "Ice Block Spell", 71),
         new Unit(Village.Home, Resource.Elixir, 215, 5, "Totem Spell", 72),
@@ -196,7 +213,7 @@ public static class Clash
         new Unit(Village.Home, Resource.Elixir, 3, 6, "Stone Slammer", 62),
         new Unit(Village.Home, Resource.Elixir, 4, 6, "Siege Barracks", 75),
         new Unit(Village.Home, Resource.Elixir, 5, 6, "Log Launcher", 87),
-        new Unit(Village.Home, Resource.Elixir, 6, 5, "Flame Flinger", 91),
+        new Unit(Village.Home, Resource.Elixir, 6, 6, "Flame Flinger", 91),
         new Unit(Village.Home, Resource.Elixir, 7, 6, "Battle Drill", 92),
         new Unit(Village.Home, Resource.Elixir, 8, 4, "Troop Launcher", 93),
         new Unit(Village.Home, Resource.Elixir, 9, 4, "Sky Wagon", 96)
